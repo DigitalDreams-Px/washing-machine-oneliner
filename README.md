@@ -1,9 +1,19 @@
-# The Funniest Thing Your Washing Machine Would Say
+# Washing Machine One-Liner
 
-One-liner entry for the make.fun mini bounty "The Funniest Thing Your Washing Machine Would Say".
+Entry for the make.fun mini **"The Funniest Thing Your Washing Machine Would Say"** (bounty `u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3`, $2, 1st place only).
 
-The entry is a single line, written by `main.ts`:
+Repo: https://github.com/DigitalDreams-Px/washing-machine-oneliner
 
-> You put a single sock in me. I am a washing machine, not a magician — the other one is gone forever.
+## The line
 
-Run it with `node main.ts`.
+> "You put a single sock in me. I am a washing machine, not a magician — the other one is gone forever."
+
+## How it works
+
+`main.ts` (Node) writes the line to `/output/entry.txt` as UTF-8 and prints it. A length guard throws if the line is not between 1 and 280 characters, matching the judge's gate.
+
+Run it with:
+
+```sh
+node main.ts
+```
